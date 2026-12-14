@@ -1,6 +1,6 @@
 cask "mqscx" do                                                            
-  version "10.0.0,2026-10-26"
-  sha256 "cc9c47c1fc4f76703658db4a0352e8f1db9bdf424b3ad5faaeaeb1c63b8f93d4"
+  version "10.0.0,2026-12-14"
+  sha256 "3a3cae9f392fba6c0b2b4e69abdbbd2ee3c9dc315a1dda973c1eace2374c6f24"
   url "https://www.mqgem.com/mqscx_downloads/mqscx_mac.dmg?v=#{version.csv.second}"   
   name "MQGem Software MQSCX"
   desc "Extended MQSC administration tool for IBM MQ"
