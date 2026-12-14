@@ -11,7 +11,7 @@ cask "mqscx" do
   caveats <<~EOS
     By installing this software via Homebrew, you agree to the terms of the 
     MQGem Software Licence Agreement: 
-     https://www.mqgem.com/eula/mqscx_licence_agreement.pdf
+      https://www.mqgem.com/eula/mqscx_licence_agreement.pdf
    
     Requires licence file from MQGem. Set MQGEML to reference your mqgem.lic file.
 
